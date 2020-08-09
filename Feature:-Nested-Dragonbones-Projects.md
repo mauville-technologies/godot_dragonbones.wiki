@@ -4,13 +4,12 @@ Basic functionality demonstrated in [this PR.](https://github.com/mauville-techn
 
 ___
 
-# High Level Outline
-
 ## How it works
 The basic idea is having the ability to define a parent animation, which can have child animations inserted into specific slots within the parent.
 
 Think putting a gun in a character's hands; or swapping characters clothing. Each of these objects can be animated independently of the parent and added together for form within engine.
 
+![](https://user-images.githubusercontent.com/1694066/89724520-12345300-d9d2-11ea-82c7-8e7919c71a40.gif)
 ## The goals
 
 1. Able to specify `N` number child animations within the editor
